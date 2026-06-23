@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "zone": "Residential" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[85.31,27.69],[85.34,27.69],[85.34,27.72],[85.31,27.72],[85.31,27.69]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone": "Commercial" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[85.34,27.69],[85.37,27.69],[85.37,27.72],[85.34,27.72],[85.34,27.69]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone": "Heritage" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[85.31,27.66],[85.34,27.66],[85.34,27.69],[85.31,27.69],[85.31,27.66]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "zone": "River Buffer" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[85.34,27.66],[85.37,27.66],[85.37,27.69],[85.34,27.69],[85.34,27.66]]]
+      }
+    }
+  ]
+}

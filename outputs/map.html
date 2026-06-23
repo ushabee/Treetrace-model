@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_861c3baa0431a4597ca51360fe7025cd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_861c3baa0431a4597ca51360fe7025cd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_861c3baa0431a4597ca51360fe7025cd = L.map(
+                "map_861c3baa0431a4597ca51360fe7025cd",
+                {
+                    center: [27.7, 85.33],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4fe9b12e4e175c1da1313cf7a21ead91 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4fe9b12e4e175c1da1313cf7a21ead91.addTo(map_861c3baa0431a4597ca51360fe7025cd);
+        
+    
+            var marker_cluster_d3c077527204bd4b2b9f477c4bf60542 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_2a383ddc0ef4a0b402a11603bee78576 = L.marker(
+                [27.71712380939944, 85.33203643377612],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_5686ee5a8635d76b00b4987b317289db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ed5131a034715c8232ae332afa2e48e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_250d1d95260f13858b3d9e0f9dcb28ce = $(`<div id="html_250d1d95260f13858b3d9e0f9dcb28ce" style="width: 100.0%; height: 100.0%;">T0 | Neem | High</div>`)[0];
+                popup_5ed5131a034715c8232ae332afa2e48e.setContent(html_250d1d95260f13858b3d9e0f9dcb28ce);
+            
+        
+
+        marker_2a383ddc0ef4a0b402a11603bee78576.bindPopup(popup_5ed5131a034715c8232ae332afa2e48e)
+        ;
+
+        
+    
+    
+                marker_2a383ddc0ef4a0b402a11603bee78576.setIcon(icon_5686ee5a8635d76b00b4987b317289db);
+            
+    
+            var marker_70bc1d3c0f81c00167f05c67b5310b21 = L.marker(
+                [27.72032591602384, 85.34037190386866],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_f73ad8523bb77d1b78612a8c1918c29c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f891a0b7c8e275c475b64c263345d99c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_178bf53483c8377222d7c911f3141a7c = $(`<div id="html_178bf53483c8377222d7c911f3141a7c" style="width: 100.0%; height: 100.0%;">T1 | Sal | High</div>`)[0];
+                popup_f891a0b7c8e275c475b64c263345d99c.setContent(html_178bf53483c8377222d7c911f3141a7c);
+            
+        
+
+        marker_70bc1d3c0f81c00167f05c67b5310b21.bindPopup(popup_f891a0b7c8e275c475b64c263345d99c)
+        ;
+
+        
+    
+    
+                marker_70bc1d3c0f81c00167f05c67b5310b21.setIcon(icon_f73ad8523bb77d1b78612a8c1918c29c);
+            
+    
+            var marker_dd1523651c967adcd23384c18c4ce6a1 = L.marker(
+                [27.684132379241397, 85.34809636740658],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_125961ef9bf051d1783b79fea9005f03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22ecb6509c0b50ea8a4deee4740ed157 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2578d68021218912ea5f5ccb4c246a5c = $(`<div id="html_2578d68021218912ea5f5ccb4c246a5c" style="width: 100.0%; height: 100.0%;">T2 | Oak | Low</div>`)[0];
+                popup_22ecb6509c0b50ea8a4deee4740ed157.setContent(html_2578d68021218912ea5f5ccb4c246a5c);
+            
+        
+
+        marker_dd1523651c967adcd23384c18c4ce6a1.bindPopup(popup_22ecb6509c0b50ea8a4deee4740ed157)
+        ;
+
+        
+    
+    
+                marker_dd1523651c967adcd23384c18c4ce6a1.setIcon(icon_125961ef9bf051d1783b79fea9005f03);
+            
+    
+            var marker_9cb90238905a596bc207bd0db259426e = L.marker(
+                [27.69699734178658, 85.3554583282679],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_8f782c5144986bea02c87108975161ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f882428df02c04d74d366a402a8a9705 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33efc018e7162a1f98da845ac3d4266f = $(`<div id="html_33efc018e7162a1f98da845ac3d4266f" style="width: 100.0%; height: 100.0%;">T3 | Sal | High</div>`)[0];
+                popup_f882428df02c04d74d366a402a8a9705.setContent(html_33efc018e7162a1f98da845ac3d4266f);
+            
+        
+
+        marker_9cb90238905a596bc207bd0db259426e.bindPopup(popup_f882428df02c04d74d366a402a8a9705)
+        ;
+
+        
+    
+    
+                marker_9cb90238905a596bc207bd0db259426e.setIcon(icon_8f782c5144986bea02c87108975161ee);
+            
+    
+            var marker_9763275c808f9dc630dee374fefc27ae = L.marker(
+                [27.687418734581765, 85.34436300268153],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_cca869bd3611fa484aaf9a020fe5bd2e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_576dc7533d0fd80efbd8a933baf1efc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a034f0b957a93d4ea3bd401b63e336b = $(`<div id="html_8a034f0b957a93d4ea3bd401b63e336b" style="width: 100.0%; height: 100.0%;">T4 | Neem | Medium</div>`)[0];
+                popup_576dc7533d0fd80efbd8a933baf1efc2.setContent(html_8a034f0b957a93d4ea3bd401b63e336b);
+            
+        
+
+        marker_9763275c808f9dc630dee374fefc27ae.bindPopup(popup_576dc7533d0fd80efbd8a933baf1efc2)
+        ;
+
+        
+    
+    
+                marker_9763275c808f9dc630dee374fefc27ae.setIcon(icon_cca869bd3611fa484aaf9a020fe5bd2e);
+            
+    
+            var marker_f84b9edbe6271afb3fc877675199274b = L.marker(
+                [27.720145230551417, 85.31030487055875],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_060bff9595a7abdf242dfa91ead626a3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52f1ba2d34f8935bc3e69adbee45ab3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd7d3b8ec2c125c6f2f011bed9c0c69c = $(`<div id="html_bd7d3b8ec2c125c6f2f011bed9c0c69c" style="width: 100.0%; height: 100.0%;">T5 | Oak | High</div>`)[0];
+                popup_52f1ba2d34f8935bc3e69adbee45ab3f.setContent(html_bd7d3b8ec2c125c6f2f011bed9c0c69c);
+            
+        
+
+        marker_f84b9edbe6271afb3fc877675199274b.bindPopup(popup_52f1ba2d34f8935bc3e69adbee45ab3f)
+        ;
+
+        
+    
+    
+                marker_f84b9edbe6271afb3fc877675199274b.setIcon(icon_060bff9595a7abdf242dfa91ead626a3);
+            
+    
+            var marker_9542eb726bba388a97db094690959e39 = L.marker(
+                [27.676414403493574, 85.34511370415771],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_0bf5f8cc84b081087c40dc5278f37ab2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8de2beedcec4368772056c6a1d00da25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d00e0987d54512ae425c0c5dd6423a01 = $(`<div id="html_d00e0987d54512ae425c0c5dd6423a01" style="width: 100.0%; height: 100.0%;">T6 | Sal | High</div>`)[0];
+                popup_8de2beedcec4368772056c6a1d00da25.setContent(html_d00e0987d54512ae425c0c5dd6423a01);
+            
+        
+
+        marker_9542eb726bba388a97db094690959e39.bindPopup(popup_8de2beedcec4368772056c6a1d00da25)
+        ;
+
+        
+    
+    
+                marker_9542eb726bba388a97db094690959e39.setIcon(icon_0bf5f8cc84b081087c40dc5278f37ab2);
+            
+    
+            var marker_11bbfd72fe1353b99ef45487d3857a7e = L.marker(
+                [27.69055840588794, 85.30574383369091],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_7b5f42bfd40f48a5e9ad72c98a233fe1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63ba79a2729d3ab0392a7d6ddde2d75c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e43ba8d51c3fbf8327faa72a3ea41697 = $(`<div id="html_e43ba8d51c3fbf8327faa72a3ea41697" style="width: 100.0%; height: 100.0%;">T7 | Pine | Medium</div>`)[0];
+                popup_63ba79a2729d3ab0392a7d6ddde2d75c.setContent(html_e43ba8d51c3fbf8327faa72a3ea41697);
+            
+        
+
+        marker_11bbfd72fe1353b99ef45487d3857a7e.bindPopup(popup_63ba79a2729d3ab0392a7d6ddde2d75c)
+        ;
+
+        
+    
+    
+                marker_11bbfd72fe1353b99ef45487d3857a7e.setIcon(icon_7b5f42bfd40f48a5e9ad72c98a233fe1);
+            
+    
+            var marker_9e23e7f82b85da5b347f53eb0194555a = L.marker(
+                [27.682982925759347, 85.34233426772082],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_6faf3336a91eb833dbba5a0d8ae4b5fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9c77bbcbd701a41ea42b2e39370e3b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04d3f0078dd2b9d97b9f980734d46e2f = $(`<div id="html_04d3f0078dd2b9d97b9f980734d46e2f" style="width: 100.0%; height: 100.0%;">T8 | Sal | Low</div>`)[0];
+                popup_d9c77bbcbd701a41ea42b2e39370e3b6.setContent(html_04d3f0078dd2b9d97b9f980734d46e2f);
+            
+        
+
+        marker_9e23e7f82b85da5b347f53eb0194555a.bindPopup(popup_d9c77bbcbd701a41ea42b2e39370e3b6)
+        ;
+
+        
+    
+    
+                marker_9e23e7f82b85da5b347f53eb0194555a.setIcon(icon_6faf3336a91eb833dbba5a0d8ae4b5fd);
+            
+    
+            var marker_9146ee0f8ae8d52fe30ec6e804cbc5cc = L.marker(
+                [27.714028078929438, 85.35263097861176],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_2fe929f9776c97fbd89a125ff93fb63f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43fe69f7014b9fffa3e4f95bf4ac0b72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b31b27d0c7884a05d99b3dedc84ac8cb = $(`<div id="html_b31b27d0c7884a05d99b3dedc84ac8cb" style="width: 100.0%; height: 100.0%;">T9 | Pine | High</div>`)[0];
+                popup_43fe69f7014b9fffa3e4f95bf4ac0b72.setContent(html_b31b27d0c7884a05d99b3dedc84ac8cb);
+            
+        
+
+        marker_9146ee0f8ae8d52fe30ec6e804cbc5cc.bindPopup(popup_43fe69f7014b9fffa3e4f95bf4ac0b72)
+        ;
+
+        
+    
+    
+                marker_9146ee0f8ae8d52fe30ec6e804cbc5cc.setIcon(icon_2fe929f9776c97fbd89a125ff93fb63f);
+            
+    
+            var marker_16a758bcbbdf7d61f2c2890c4b960419 = L.marker(
+                [27.707400887448024, 85.30510288239293],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_34a1040d5a2e59604bfd59750dbc60b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1de5694c4baad5f371f64e605ff0063c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcfe3d890fd1806a8a911a13c813d1a7 = $(`<div id="html_bcfe3d890fd1806a8a911a13c813d1a7" style="width: 100.0%; height: 100.0%;">T10 | Oak | Medium</div>`)[0];
+                popup_1de5694c4baad5f371f64e605ff0063c.setContent(html_bcfe3d890fd1806a8a911a13c813d1a7);
+            
+        
+
+        marker_16a758bcbbdf7d61f2c2890c4b960419.bindPopup(popup_1de5694c4baad5f371f64e605ff0063c)
+        ;
+
+        
+    
+    
+                marker_16a758bcbbdf7d61f2c2890c4b960419.setIcon(icon_34a1040d5a2e59604bfd59750dbc60b2);
+            
+    
+            var marker_4481f70a208d55879be81bf1cd33c8b6 = L.marker(
+                [27.7120073247724, 85.35101087472218],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d9c7f2f2f42648da156757d21475d0eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0637f72ec6a7f586edf1055c5c74375f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00975fb1b7325a725ba6f0e0f91b5165 = $(`<div id="html_00975fb1b7325a725ba6f0e0f91b5165" style="width: 100.0%; height: 100.0%;">T11 | Oak | Low</div>`)[0];
+                popup_0637f72ec6a7f586edf1055c5c74375f.setContent(html_00975fb1b7325a725ba6f0e0f91b5165);
+            
+        
+
+        marker_4481f70a208d55879be81bf1cd33c8b6.bindPopup(popup_0637f72ec6a7f586edf1055c5c74375f)
+        ;
+
+        
+    
+    
+                marker_4481f70a208d55879be81bf1cd33c8b6.setIcon(icon_d9c7f2f2f42648da156757d21475d0eb);
+            
+    
+            var marker_79e33c355e5579ccf12e71f7aac1bac0 = L.marker(
+                [27.725017197274017, 85.31264995787869],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_2db18566c46f69f499b1078043904b5c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1396451b1a6b75a4691473fd4c4adbab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f0a6019925ea45eb857ef3c7a8ed62d = $(`<div id="html_2f0a6019925ea45eb857ef3c7a8ed62d" style="width: 100.0%; height: 100.0%;">T12 | Neem | High</div>`)[0];
+                popup_1396451b1a6b75a4691473fd4c4adbab.setContent(html_2f0a6019925ea45eb857ef3c7a8ed62d);
+            
+        
+
+        marker_79e33c355e5579ccf12e71f7aac1bac0.bindPopup(popup_1396451b1a6b75a4691473fd4c4adbab)
+        ;
+
+        
+    
+    
+                marker_79e33c355e5579ccf12e71f7aac1bac0.setIcon(icon_2db18566c46f69f499b1078043904b5c);
+            
+    
+            var marker_e4c0201733e06634b4826679b1ce60c9 = L.marker(
+                [27.68981461451575, 85.3366311636343],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_b6f79b428386bc838a1fd90b405686e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6bed0140fe9e3402804ddbe3dd1d3bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a0f1375b7433801f79311197d9007c0 = $(`<div id="html_7a0f1375b7433801f79311197d9007c0" style="width: 100.0%; height: 100.0%;">T13 | Neem | High</div>`)[0];
+                popup_a6bed0140fe9e3402804ddbe3dd1d3bd.setContent(html_7a0f1375b7433801f79311197d9007c0);
+            
+        
+
+        marker_e4c0201733e06634b4826679b1ce60c9.bindPopup(popup_a6bed0140fe9e3402804ddbe3dd1d3bd)
+        ;
+
+        
+    
+    
+                marker_e4c0201733e06634b4826679b1ce60c9.setIcon(icon_b6f79b428386bc838a1fd90b405686e4);
+            
+    
+            var marker_fdca258a8ee73ec7bb636daebf960911 = L.marker(
+                [27.6852985800219, 85.33300003934156],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_549a951fe0a99592a2e9221eb9de4e44 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7bf3eccd1bdaf07280efa5c08dfa6a17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5ae13e5645556681a265c816315ae0b = $(`<div id="html_a5ae13e5645556681a265c816315ae0b" style="width: 100.0%; height: 100.0%;">T14 | Neem | High</div>`)[0];
+                popup_7bf3eccd1bdaf07280efa5c08dfa6a17.setContent(html_a5ae13e5645556681a265c816315ae0b);
+            
+        
+
+        marker_fdca258a8ee73ec7bb636daebf960911.bindPopup(popup_7bf3eccd1bdaf07280efa5c08dfa6a17)
+        ;
+
+        
+    
+    
+                marker_fdca258a8ee73ec7bb636daebf960911.setIcon(icon_549a951fe0a99592a2e9221eb9de4e44);
+            
+    
+            var marker_42e90c710a45d787bb58331d2d075a3b = L.marker(
+                [27.67678505608562, 85.3444914688805],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_4a9904bfe1aa69314de772d85467f656 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_41195ef7b448984c0171d43e6a1933fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69167d48cb7b5b50597f363a96b2fe34 = $(`<div id="html_69167d48cb7b5b50597f363a96b2fe34" style="width: 100.0%; height: 100.0%;">T15 | Oak | Medium</div>`)[0];
+                popup_41195ef7b448984c0171d43e6a1933fe.setContent(html_69167d48cb7b5b50597f363a96b2fe34);
+            
+        
+
+        marker_42e90c710a45d787bb58331d2d075a3b.bindPopup(popup_41195ef7b448984c0171d43e6a1933fe)
+        ;
+
+        
+    
+    
+                marker_42e90c710a45d787bb58331d2d075a3b.setIcon(icon_4a9904bfe1aa69314de772d85467f656);
+            
+    
+            var marker_8fba755b3173db55dc8d2a60e33e7208 = L.marker(
+                [27.72515894222277, 85.31385993255888],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_ab1a36765dd4b3b33d0ea0a2d438f7aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c7689cf567470d02ac9dec177399a34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e8af03c1d6c5208897c95ddaa4df31e = $(`<div id="html_4e8af03c1d6c5208897c95ddaa4df31e" style="width: 100.0%; height: 100.0%;">T16 | Sal | High</div>`)[0];
+                popup_4c7689cf567470d02ac9dec177399a34.setContent(html_4e8af03c1d6c5208897c95ddaa4df31e);
+            
+        
+
+        marker_8fba755b3173db55dc8d2a60e33e7208.bindPopup(popup_4c7689cf567470d02ac9dec177399a34)
+        ;
+
+        
+    
+    
+                marker_8fba755b3173db55dc8d2a60e33e7208.setIcon(icon_ab1a36765dd4b3b33d0ea0a2d438f7aa);
+            
+    
+            var marker_b2040a7d4b199636eb192ed1481698d4 = L.marker(
+                [27.724766502793173, 85.32794557841713],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_f8255193d7d9c28c7f6a25ceb2ab8f2d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9a7a02eaab0112f44ee6278a11e17f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afceb9f05ef60e66936fb8b35294e41b = $(`<div id="html_afceb9f05ef60e66936fb8b35294e41b" style="width: 100.0%; height: 100.0%;">T17 | Neem | High</div>`)[0];
+                popup_d9a7a02eaab0112f44ee6278a11e17f2.setContent(html_afceb9f05ef60e66936fb8b35294e41b);
+            
+        
+
+        marker_b2040a7d4b199636eb192ed1481698d4.bindPopup(popup_d9a7a02eaab0112f44ee6278a11e17f2)
+        ;
+
+        
+    
+    
+                marker_b2040a7d4b199636eb192ed1481698d4.setIcon(icon_f8255193d7d9c28c7f6a25ceb2ab8f2d);
+            
+    
+            var marker_e3276ce2d425031dfbee6e1cd9b74991 = L.marker(
+                [27.67129359246929, 85.35029056264217],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d2c7c0dc6a84ce10914dd73b863f543a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2077398b4b633096f46b88b0e84c46b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53476b4f2c27cb59902960176c5ab519 = $(`<div id="html_53476b4f2c27cb59902960176c5ab519" style="width: 100.0%; height: 100.0%;">T18 | Sal | High</div>`)[0];
+                popup_2077398b4b633096f46b88b0e84c46b9.setContent(html_53476b4f2c27cb59902960176c5ab519);
+            
+        
+
+        marker_e3276ce2d425031dfbee6e1cd9b74991.bindPopup(popup_2077398b4b633096f46b88b0e84c46b9)
+        ;
+
+        
+    
+    
+                marker_e3276ce2d425031dfbee6e1cd9b74991.setIcon(icon_d2c7c0dc6a84ce10914dd73b863f543a);
+            
+    
+            var marker_f366e45b3e6a341d1fd85fe8876c6d6f = L.marker(
+                [27.670125101625835, 85.31109474410648],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_dbce356116f5fdc440412f3b84754c3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c97f68559f3063d38008203b2b4bb21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8b7c856cb9f0e544935c14652e6e649 = $(`<div id="html_e8b7c856cb9f0e544935c14652e6e649" style="width: 100.0%; height: 100.0%;">T19 | Pine | Medium</div>`)[0];
+                popup_7c97f68559f3063d38008203b2b4bb21.setContent(html_e8b7c856cb9f0e544935c14652e6e649);
+            
+        
+
+        marker_f366e45b3e6a341d1fd85fe8876c6d6f.bindPopup(popup_7c97f68559f3063d38008203b2b4bb21)
+        ;
+
+        
+    
+    
+                marker_f366e45b3e6a341d1fd85fe8876c6d6f.setIcon(icon_dbce356116f5fdc440412f3b84754c3e);
+            
+    
+            var marker_abadeb2c0ab0fe291def27876c0f6084 = L.marker(
+                [27.719416842363657, 85.30519023172027],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_578292461a8e1cd59d55883b8b7ccb57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d4c96c879445cfa6f777985bf321580 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09ccfa61fe488d5ba515053a28849d5d = $(`<div id="html_09ccfa61fe488d5ba515053a28849d5d" style="width: 100.0%; height: 100.0%;">T20 | Neem | High</div>`)[0];
+                popup_5d4c96c879445cfa6f777985bf321580.setContent(html_09ccfa61fe488d5ba515053a28849d5d);
+            
+        
+
+        marker_abadeb2c0ab0fe291def27876c0f6084.bindPopup(popup_5d4c96c879445cfa6f777985bf321580)
+        ;
+
+        
+    
+    
+                marker_abadeb2c0ab0fe291def27876c0f6084.setIcon(icon_578292461a8e1cd59d55883b8b7ccb57);
+            
+    
+            var marker_48f42116d44879fa09e9e7f7d16f5055 = L.marker(
+                [27.71169655539573, 85.3015702296045],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_4eea30168e9fcbd483d3aff52ee8066d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3ea463c693b9209f9eff3c153cfd2d25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b90ddf83b1ec4de0ad87ea48968ad76c = $(`<div id="html_b90ddf83b1ec4de0ad87ea48968ad76c" style="width: 100.0%; height: 100.0%;">T21 | Neem | Medium</div>`)[0];
+                popup_3ea463c693b9209f9eff3c153cfd2d25.setContent(html_b90ddf83b1ec4de0ad87ea48968ad76c);
+            
+        
+
+        marker_48f42116d44879fa09e9e7f7d16f5055.bindPopup(popup_3ea463c693b9209f9eff3c153cfd2d25)
+        ;
+
+        
+    
+    
+                marker_48f42116d44879fa09e9e7f7d16f5055.setIcon(icon_4eea30168e9fcbd483d3aff52ee8066d);
+            
+    
+            var marker_1a2f0d0231a3a9adf035bfdb7bd78d0f = L.marker(
+                [27.67533346662365, 85.31915436452621],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_2e2d927bd5e45928587911783071dd8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1365cd8526e505c5a15c6ef81c71c977 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f549ab124ed18c0a73e9e9d00464d70 = $(`<div id="html_3f549ab124ed18c0a73e9e9d00464d70" style="width: 100.0%; height: 100.0%;">T22 | Sal | Medium</div>`)[0];
+                popup_1365cd8526e505c5a15c6ef81c71c977.setContent(html_3f549ab124ed18c0a73e9e9d00464d70);
+            
+        
+
+        marker_1a2f0d0231a3a9adf035bfdb7bd78d0f.bindPopup(popup_1365cd8526e505c5a15c6ef81c71c977)
+        ;
+
+        
+    
+    
+                marker_1a2f0d0231a3a9adf035bfdb7bd78d0f.setIcon(icon_2e2d927bd5e45928587911783071dd8f);
+            
+    
+            var marker_dfc9bf68681dd130effab95dc37376ff = L.marker(
+                [27.724407568296872, 85.30569244539461],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_dff31527bf12c62a6b826dae1aae4639 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff73976532e4b6de4325ce9ba3c098f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac76f1551de44b8984b435f159b19431 = $(`<div id="html_ac76f1551de44b8984b435f159b19431" style="width: 100.0%; height: 100.0%;">T23 | Neem | High</div>`)[0];
+                popup_ff73976532e4b6de4325ce9ba3c098f6.setContent(html_ac76f1551de44b8984b435f159b19431);
+            
+        
+
+        marker_dfc9bf68681dd130effab95dc37376ff.bindPopup(popup_ff73976532e4b6de4325ce9ba3c098f6)
+        ;
+
+        
+    
+    
+                marker_dfc9bf68681dd130effab95dc37376ff.setIcon(icon_dff31527bf12c62a6b826dae1aae4639);
+            
+    
+            var marker_4a42f38e002abc2e49bca8386e3d8ccc = L.marker(
+                [27.71109612045046, 85.32122659982208],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_730bcad181add98acbd0f7745b3b919a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_605e24072154acb0423ca608235ca332 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d61425a0030aee8e1a7f57f98392a70 = $(`<div id="html_4d61425a0030aee8e1a7f57f98392a70" style="width: 100.0%; height: 100.0%;">T24 | Neem | Medium</div>`)[0];
+                popup_605e24072154acb0423ca608235ca332.setContent(html_4d61425a0030aee8e1a7f57f98392a70);
+            
+        
+
+        marker_4a42f38e002abc2e49bca8386e3d8ccc.bindPopup(popup_605e24072154acb0423ca608235ca332)
+        ;
+
+        
+    
+    
+                marker_4a42f38e002abc2e49bca8386e3d8ccc.setIcon(icon_730bcad181add98acbd0f7745b3b919a);
+            
+    
+            var marker_d8934bd8dbd98c22c83c612dd0bc121b = L.marker(
+                [27.722382531430277, 85.31493013342282],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d41f038653bcba8b8bb563d96d85aa07 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e2bd5c8354f525a5a61f6887c91b9e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d749c1d27b7f57289642a31da7e7a327 = $(`<div id="html_d749c1d27b7f57289642a31da7e7a327" style="width: 100.0%; height: 100.0%;">T25 | Neem | High</div>`)[0];
+                popup_5e2bd5c8354f525a5a61f6887c91b9e4.setContent(html_d749c1d27b7f57289642a31da7e7a327);
+            
+        
+
+        marker_d8934bd8dbd98c22c83c612dd0bc121b.bindPopup(popup_5e2bd5c8354f525a5a61f6887c91b9e4)
+        ;
+
+        
+    
+    
+                marker_d8934bd8dbd98c22c83c612dd0bc121b.setIcon(icon_d41f038653bcba8b8bb563d96d85aa07);
+            
+    
+            var marker_125081e0b4ba60785b0c6074b527cf45 = L.marker(
+                [27.685094812090167, 85.34833025019773],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_f27df2a30bfdfe83e92a4c444b3e5b0d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_438b5a1eebdd30c21469cf7d5fae0a45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_254d26224873b175ee7ee5f4e4a0bd14 = $(`<div id="html_254d26224873b175ee7ee5f4e4a0bd14" style="width: 100.0%; height: 100.0%;">T26 | Pine | Low</div>`)[0];
+                popup_438b5a1eebdd30c21469cf7d5fae0a45.setContent(html_254d26224873b175ee7ee5f4e4a0bd14);
+            
+        
+
+        marker_125081e0b4ba60785b0c6074b527cf45.bindPopup(popup_438b5a1eebdd30c21469cf7d5fae0a45)
+        ;
+
+        
+    
+    
+                marker_125081e0b4ba60785b0c6074b527cf45.setIcon(icon_f27df2a30bfdfe83e92a4c444b3e5b0d);
+            
+    
+            var marker_c947690a6d87238473d772f1f2d86fc4 = L.marker(
+                [27.727073337284857, 85.3332605865716],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_46209d48aaab47f9629037b3f8c5a0c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d1174036bf442f96457cd6b61b26b0b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46a58e644ec236698b5cd1612af59e81 = $(`<div id="html_46a58e644ec236698b5cd1612af59e81" style="width: 100.0%; height: 100.0%;">T27 | Oak | High</div>`)[0];
+                popup_d1174036bf442f96457cd6b61b26b0b5.setContent(html_46a58e644ec236698b5cd1612af59e81);
+            
+        
+
+        marker_c947690a6d87238473d772f1f2d86fc4.bindPopup(popup_d1174036bf442f96457cd6b61b26b0b5)
+        ;
+
+        
+    
+    
+                marker_c947690a6d87238473d772f1f2d86fc4.setIcon(icon_46209d48aaab47f9629037b3f8c5a0c4);
+            
+    
+            var marker_92122acdde106f47e3b873ed3f23aead = L.marker(
+                [27.720171957319433, 85.34304768245202],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_8078c5585aa11a4261e0e6189caa4d4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1cb5688b0e4f3c6fe1ad2f9097671953 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9c85852836ba79547fa09c67618e50d = $(`<div id="html_a9c85852836ba79547fa09c67618e50d" style="width: 100.0%; height: 100.0%;">T28 | Sal | High</div>`)[0];
+                popup_1cb5688b0e4f3c6fe1ad2f9097671953.setContent(html_a9c85852836ba79547fa09c67618e50d);
+            
+        
+
+        marker_92122acdde106f47e3b873ed3f23aead.bindPopup(popup_1cb5688b0e4f3c6fe1ad2f9097671953)
+        ;
+
+        
+    
+    
+                marker_92122acdde106f47e3b873ed3f23aead.setIcon(icon_8078c5585aa11a4261e0e6189caa4d4a);
+            
+    
+            var marker_4ce206fd12a6d9abe4c373202608cc9d = L.marker(
+                [27.706550044109992, 85.32479465613875],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_4be2cc79283fbe83d54e470d9089f778 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54622f9de7b992e2700243d4f795332b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b0bc079459622ed78e9d2066d3e8f5f = $(`<div id="html_6b0bc079459622ed78e9d2066d3e8f5f" style="width: 100.0%; height: 100.0%;">T29 | Oak | High</div>`)[0];
+                popup_54622f9de7b992e2700243d4f795332b.setContent(html_6b0bc079459622ed78e9d2066d3e8f5f);
+            
+        
+
+        marker_4ce206fd12a6d9abe4c373202608cc9d.bindPopup(popup_54622f9de7b992e2700243d4f795332b)
+        ;
+
+        
+    
+    
+                marker_4ce206fd12a6d9abe4c373202608cc9d.setIcon(icon_4be2cc79283fbe83d54e470d9089f778);
+            
+    
+            var marker_08120c13957cbc92b894c1570fb461f3 = L.marker(
+                [27.68072116380726, 85.3519863753464],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d50ece6b91ab4075eea24b9dbb4a7cc5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3e5d989378e8683d23fc6f11a3aed77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_643123b78a896cb389ef53e59b5503e6 = $(`<div id="html_643123b78a896cb389ef53e59b5503e6" style="width: 100.0%; height: 100.0%;">T30 | Neem | High</div>`)[0];
+                popup_b3e5d989378e8683d23fc6f11a3aed77.setContent(html_643123b78a896cb389ef53e59b5503e6);
+            
+        
+
+        marker_08120c13957cbc92b894c1570fb461f3.bindPopup(popup_b3e5d989378e8683d23fc6f11a3aed77)
+        ;
+
+        
+    
+    
+                marker_08120c13957cbc92b894c1570fb461f3.setIcon(icon_d50ece6b91ab4075eea24b9dbb4a7cc5);
+            
+    
+            var marker_26602edf0aba2da3fdf68c68e0b8fe9c = L.marker(
+                [27.72493582513659, 85.34305316983738],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d4461b0b952963f6647d26e7ba8a3890 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d1d9211724d4fc44de2a5b50ad4eb3ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0eb4595698741b4f76b0020c7ef1524 = $(`<div id="html_b0eb4595698741b4f76b0020c7ef1524" style="width: 100.0%; height: 100.0%;">T31 | Oak | High</div>`)[0];
+                popup_d1d9211724d4fc44de2a5b50ad4eb3ff.setContent(html_b0eb4595698741b4f76b0020c7ef1524);
+            
+        
+
+        marker_26602edf0aba2da3fdf68c68e0b8fe9c.bindPopup(popup_d1d9211724d4fc44de2a5b50ad4eb3ff)
+        ;
+
+        
+    
+    
+                marker_26602edf0aba2da3fdf68c68e0b8fe9c.setIcon(icon_d4461b0b952963f6647d26e7ba8a3890);
+            
+    
+            var marker_3be713ab8a23ffb865b886086092dbcf = L.marker(
+                [27.699859891788417, 85.3001662043024],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_804f047c315748bef9c6028ceb2bfef9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04e05ea6be3cc0397ac93e5cd0d73de4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a320691f13038271a17111e6639a6c4 = $(`<div id="html_5a320691f13038271a17111e6639a6c4" style="width: 100.0%; height: 100.0%;">T32 | Oak | High</div>`)[0];
+                popup_04e05ea6be3cc0397ac93e5cd0d73de4.setContent(html_5a320691f13038271a17111e6639a6c4);
+            
+        
+
+        marker_3be713ab8a23ffb865b886086092dbcf.bindPopup(popup_04e05ea6be3cc0397ac93e5cd0d73de4)
+        ;
+
+        
+    
+    
+                marker_3be713ab8a23ffb865b886086092dbcf.setIcon(icon_804f047c315748bef9c6028ceb2bfef9);
+            
+    
+            var marker_bce14f2b528867b9a74dc96ebd5f8ccf = L.marker(
+                [27.676726298755653, 85.35637509715383],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_c02095c79f0e2e1d4c1d54109183dfa7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_743fb06ee1bddb08da7e5b282cf2d3a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8655df3eb65513d785d0ad13b9a33c73 = $(`<div id="html_8655df3eb65513d785d0ad13b9a33c73" style="width: 100.0%; height: 100.0%;">T33 | Pine | Low</div>`)[0];
+                popup_743fb06ee1bddb08da7e5b282cf2d3a9.setContent(html_8655df3eb65513d785d0ad13b9a33c73);
+            
+        
+
+        marker_bce14f2b528867b9a74dc96ebd5f8ccf.bindPopup(popup_743fb06ee1bddb08da7e5b282cf2d3a9)
+        ;
+
+        
+    
+    
+                marker_bce14f2b528867b9a74dc96ebd5f8ccf.setIcon(icon_c02095c79f0e2e1d4c1d54109183dfa7);
+            
+    
+            var marker_2e69c86654839f3d5618b5fee121175c = L.marker(
+                [27.70961477117727, 85.35393342682238],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d014218491925af62254ffc418eeafaf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_290b5c5bdf4370170617d4ef97bf5dce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ea79cceaab40a490d904629b42b2620 = $(`<div id="html_7ea79cceaab40a490d904629b42b2620" style="width: 100.0%; height: 100.0%;">T34 | Oak | Low</div>`)[0];
+                popup_290b5c5bdf4370170617d4ef97bf5dce.setContent(html_7ea79cceaab40a490d904629b42b2620);
+            
+        
+
+        marker_2e69c86654839f3d5618b5fee121175c.bindPopup(popup_290b5c5bdf4370170617d4ef97bf5dce)
+        ;
+
+        
+    
+    
+                marker_2e69c86654839f3d5618b5fee121175c.setIcon(icon_d014218491925af62254ffc418eeafaf);
+            
+    
+            var marker_bf67e720bd3d18492c8547ecc9e51dfc = L.marker(
+                [27.71858329207831, 85.32365104338483],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_1a661c278e68d987c2eaa7e51e33eb2f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4faa5e51b1df5f0bb2d185e4552a5363 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00a427ae91ff9474c0a674e3ffab1b87 = $(`<div id="html_00a427ae91ff9474c0a674e3ffab1b87" style="width: 100.0%; height: 100.0%;">T35 | Pine | High</div>`)[0];
+                popup_4faa5e51b1df5f0bb2d185e4552a5363.setContent(html_00a427ae91ff9474c0a674e3ffab1b87);
+            
+        
+
+        marker_bf67e720bd3d18492c8547ecc9e51dfc.bindPopup(popup_4faa5e51b1df5f0bb2d185e4552a5363)
+        ;
+
+        
+    
+    
+                marker_bf67e720bd3d18492c8547ecc9e51dfc.setIcon(icon_1a661c278e68d987c2eaa7e51e33eb2f);
+            
+    
+            var marker_9f109d5c0a5f9fc2f3ecfc9ad6ddeccb = L.marker(
+                [27.683968222160683, 85.35376027654837],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_b7d151293f353643dac04589d3d2994b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c95f922587f32fd54996a239db96cce1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d28d1e279726f769020aec60236a2125 = $(`<div id="html_d28d1e279726f769020aec60236a2125" style="width: 100.0%; height: 100.0%;">T36 | Neem | Medium</div>`)[0];
+                popup_c95f922587f32fd54996a239db96cce1.setContent(html_d28d1e279726f769020aec60236a2125);
+            
+        
+
+        marker_9f109d5c0a5f9fc2f3ecfc9ad6ddeccb.bindPopup(popup_c95f922587f32fd54996a239db96cce1)
+        ;
+
+        
+    
+    
+                marker_9f109d5c0a5f9fc2f3ecfc9ad6ddeccb.setIcon(icon_b7d151293f353643dac04589d3d2994b);
+            
+    
+            var marker_1bb862618a0414b19d467fdb289173af = L.marker(
+                [27.69319715097198, 85.35141256226893],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_17a1e63cea956ae49f0a8882841a09b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb4c0837df4a1da78b09578c7564b14d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8894dc0ca4503dad3daa6a4de0834f42 = $(`<div id="html_8894dc0ca4503dad3daa6a4de0834f42" style="width: 100.0%; height: 100.0%;">T37 | Neem | Low</div>`)[0];
+                popup_bb4c0837df4a1da78b09578c7564b14d.setContent(html_8894dc0ca4503dad3daa6a4de0834f42);
+            
+        
+
+        marker_1bb862618a0414b19d467fdb289173af.bindPopup(popup_bb4c0837df4a1da78b09578c7564b14d)
+        ;
+
+        
+    
+    
+                marker_1bb862618a0414b19d467fdb289173af.setIcon(icon_17a1e63cea956ae49f0a8882841a09b0);
+            
+    
+            var marker_38dd474eeeff90fd6829072a7b1ddde2 = L.marker(
+                [27.68499046078698, 85.32657232109078],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_da2f1f8e5b0781593183d822aba3939c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b0f097a9101466c7da118fd12a61f8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f91addf65c1442f78d88ddcc1a149032 = $(`<div id="html_f91addf65c1442f78d88ddcc1a149032" style="width: 100.0%; height: 100.0%;">T38 | Oak | Low</div>`)[0];
+                popup_3b0f097a9101466c7da118fd12a61f8f.setContent(html_f91addf65c1442f78d88ddcc1a149032);
+            
+        
+
+        marker_38dd474eeeff90fd6829072a7b1ddde2.bindPopup(popup_3b0f097a9101466c7da118fd12a61f8f)
+        ;
+
+        
+    
+    
+                marker_38dd474eeeff90fd6829072a7b1ddde2.setIcon(icon_da2f1f8e5b0781593183d822aba3939c);
+            
+    
+            var marker_db331ee1da285129b2396f6c349d2e70 = L.marker(
+                [27.712854143878786, 85.3265522576264],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_7d310119ec5d847051991c4e441f8078 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea80b3955a33b5cb24542f713a000e8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96b23dcae9f6a8a7e4fa80b2cee74485 = $(`<div id="html_96b23dcae9f6a8a7e4fa80b2cee74485" style="width: 100.0%; height: 100.0%;">T39 | Pine | Medium</div>`)[0];
+                popup_ea80b3955a33b5cb24542f713a000e8f.setContent(html_96b23dcae9f6a8a7e4fa80b2cee74485);
+            
+        
+
+        marker_db331ee1da285129b2396f6c349d2e70.bindPopup(popup_ea80b3955a33b5cb24542f713a000e8f)
+        ;
+
+        
+    
+    
+                marker_db331ee1da285129b2396f6c349d2e70.setIcon(icon_7d310119ec5d847051991c4e441f8078);
+            
+    
+            var marker_ca180787df680257ce4d56ce35db87c1 = L.marker(
+                [27.72622718439322, 85.3297569640197],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_08968602d0b403b62f19ada9b0bd8626 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67ccf64fa4d7c66b258af34133d7c27f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b780ef7a20626a2218a0e5974886deac = $(`<div id="html_b780ef7a20626a2218a0e5974886deac" style="width: 100.0%; height: 100.0%;">T40 | Oak | Medium</div>`)[0];
+                popup_67ccf64fa4d7c66b258af34133d7c27f.setContent(html_b780ef7a20626a2218a0e5974886deac);
+            
+        
+
+        marker_ca180787df680257ce4d56ce35db87c1.bindPopup(popup_67ccf64fa4d7c66b258af34133d7c27f)
+        ;
+
+        
+    
+    
+                marker_ca180787df680257ce4d56ce35db87c1.setIcon(icon_08968602d0b403b62f19ada9b0bd8626);
+            
+    
+            var marker_6ba1c2317f0382b3390c6822613132d8 = L.marker(
+                [27.70155620973232, 85.34485357596706],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_0dccc9180ccee67170cbcb3e59a9483f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_630361bc3c1f3dcb75c0059cb83fb4da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6dad43383a2ce938374684e94be7459b = $(`<div id="html_6dad43383a2ce938374684e94be7459b" style="width: 100.0%; height: 100.0%;">T41 | Neem | High</div>`)[0];
+                popup_630361bc3c1f3dcb75c0059cb83fb4da.setContent(html_6dad43383a2ce938374684e94be7459b);
+            
+        
+
+        marker_6ba1c2317f0382b3390c6822613132d8.bindPopup(popup_630361bc3c1f3dcb75c0059cb83fb4da)
+        ;
+
+        
+    
+    
+                marker_6ba1c2317f0382b3390c6822613132d8.setIcon(icon_0dccc9180ccee67170cbcb3e59a9483f);
+            
+    
+            var marker_b5e0ab20a4b26bd574c3bb2ba821c918 = L.marker(
+                [27.727812311691377, 85.3207740341039],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_d72d573625d9f5083a5499f7bfa00a95 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_759e447ae30ba0450d56ea5ee5cbfcdf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8ae61f7f61fab5fac07bdc4ba2627b7 = $(`<div id="html_a8ae61f7f61fab5fac07bdc4ba2627b7" style="width: 100.0%; height: 100.0%;">T42 | Pine | Medium</div>`)[0];
+                popup_759e447ae30ba0450d56ea5ee5cbfcdf.setContent(html_a8ae61f7f61fab5fac07bdc4ba2627b7);
+            
+        
+
+        marker_b5e0ab20a4b26bd574c3bb2ba821c918.bindPopup(popup_759e447ae30ba0450d56ea5ee5cbfcdf)
+        ;
+
+        
+    
+    
+                marker_b5e0ab20a4b26bd574c3bb2ba821c918.setIcon(icon_d72d573625d9f5083a5499f7bfa00a95);
+            
+    
+            var marker_398ba62530ba0c2fcc32ba2667bba577 = L.marker(
+                [27.703338948425834, 85.30118475664479],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_767c6f1a4ea0c907d7a27f8e955a3512 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d64ece2b488aa56d2165649cd840a19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e06b14c416dd3e1096ab275a677c80e6 = $(`<div id="html_e06b14c416dd3e1096ab275a677c80e6" style="width: 100.0%; height: 100.0%;">T43 | Pine | High</div>`)[0];
+                popup_4d64ece2b488aa56d2165649cd840a19.setContent(html_e06b14c416dd3e1096ab275a677c80e6);
+            
+        
+
+        marker_398ba62530ba0c2fcc32ba2667bba577.bindPopup(popup_4d64ece2b488aa56d2165649cd840a19)
+        ;
+
+        
+    
+    
+                marker_398ba62530ba0c2fcc32ba2667bba577.setIcon(icon_767c6f1a4ea0c907d7a27f8e955a3512);
+            
+    
+            var marker_ee2c9e1b2a4fe88f96bf88c26731b84f = L.marker(
+                [27.670585285834264, 85.3314274366163],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_4a7c179540006bda1d75a39da890f231 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_871d87527af07af592051da39af260e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6644cbd1406ca85c04f2ebb776a9119 = $(`<div id="html_f6644cbd1406ca85c04f2ebb776a9119" style="width: 100.0%; height: 100.0%;">T44 | Oak | Low</div>`)[0];
+                popup_871d87527af07af592051da39af260e5.setContent(html_f6644cbd1406ca85c04f2ebb776a9119);
+            
+        
+
+        marker_ee2c9e1b2a4fe88f96bf88c26731b84f.bindPopup(popup_871d87527af07af592051da39af260e5)
+        ;
+
+        
+    
+    
+                marker_ee2c9e1b2a4fe88f96bf88c26731b84f.setIcon(icon_4a7c179540006bda1d75a39da890f231);
+            
+    
+            var marker_31984876374ad7b8a0578147d39a67c2 = L.marker(
+                [27.70563520877448, 85.32000333184637],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_5eb1eb41b8d08366db08aeda89696af6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cea707b0fc41468f729e19f1472fe55b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8af584fd6db507c1c4d30de53af9542 = $(`<div id="html_b8af584fd6db507c1c4d30de53af9542" style="width: 100.0%; height: 100.0%;">T45 | Pine | Low</div>`)[0];
+                popup_cea707b0fc41468f729e19f1472fe55b.setContent(html_b8af584fd6db507c1c4d30de53af9542);
+            
+        
+
+        marker_31984876374ad7b8a0578147d39a67c2.bindPopup(popup_cea707b0fc41468f729e19f1472fe55b)
+        ;
+
+        
+    
+    
+                marker_31984876374ad7b8a0578147d39a67c2.setIcon(icon_5eb1eb41b8d08366db08aeda89696af6);
+            
+    
+            var marker_deb59822c3bacb2fbae7d8ac010e04c5 = L.marker(
+                [27.70595761344375, 85.35655138587843],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_095a3c046a8e456fdc3de61fa6b1834f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73a9e06292a918f0c12fc97fc7667bbf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5570681c4893ff3374fc54d4348f08eb = $(`<div id="html_5570681c4893ff3374fc54d4348f08eb" style="width: 100.0%; height: 100.0%;">T46 | Neem | Medium</div>`)[0];
+                popup_73a9e06292a918f0c12fc97fc7667bbf.setContent(html_5570681c4893ff3374fc54d4348f08eb);
+            
+        
+
+        marker_deb59822c3bacb2fbae7d8ac010e04c5.bindPopup(popup_73a9e06292a918f0c12fc97fc7667bbf)
+        ;
+
+        
+    
+    
+                marker_deb59822c3bacb2fbae7d8ac010e04c5.setIcon(icon_095a3c046a8e456fdc3de61fa6b1834f);
+            
+    
+            var marker_92be491e9a6e0ab5a47c64f336d4b9fc = L.marker(
+                [27.71151923142203, 85.35126458510594],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_be3f08d9524e24789e5f0c482e91abf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a50cc3e224eb32460688a3f7f25b338b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9380ed1f2c3ac6de4f96268b21680561 = $(`<div id="html_9380ed1f2c3ac6de4f96268b21680561" style="width: 100.0%; height: 100.0%;">T47 | Sal | Low</div>`)[0];
+                popup_a50cc3e224eb32460688a3f7f25b338b.setContent(html_9380ed1f2c3ac6de4f96268b21680561);
+            
+        
+
+        marker_92be491e9a6e0ab5a47c64f336d4b9fc.bindPopup(popup_a50cc3e224eb32460688a3f7f25b338b)
+        ;
+
+        
+    
+    
+                marker_92be491e9a6e0ab5a47c64f336d4b9fc.setIcon(icon_be3f08d9524e24789e5f0c482e91abf8);
+            
+    
+            var marker_13aa685accf5d8b2665e98df7f177647 = L.marker(
+                [27.705178785329082, 85.34789153478128],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_7c116e33c304ba68a87e926eb8334545 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ecee96b922501adc848d135b2ad4b4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c8f0461dc1a92d96e6917b48262766a = $(`<div id="html_1c8f0461dc1a92d96e6917b48262766a" style="width: 100.0%; height: 100.0%;">T48 | Sal | Low</div>`)[0];
+                popup_7ecee96b922501adc848d135b2ad4b4a.setContent(html_1c8f0461dc1a92d96e6917b48262766a);
+            
+        
+
+        marker_13aa685accf5d8b2665e98df7f177647.bindPopup(popup_7ecee96b922501adc848d135b2ad4b4a)
+        ;
+
+        
+    
+    
+                marker_13aa685accf5d8b2665e98df7f177647.setIcon(icon_7c116e33c304ba68a87e926eb8334545);
+            
+    
+            var marker_82ac25723cb749b08abf33e460c1722b = L.marker(
+                [27.69060512927036, 85.31502763194871],
+                {
+}
+            ).addTo(marker_cluster_d3c077527204bd4b2b9f477c4bf60542);
+        
+    
+            var icon_0cb63102edf3021a85de9c73a7ae81ba = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f15ae771d92b1e21db40709928385d91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a666b3f6185bde27070af7464711b69 = $(`<div id="html_9a666b3f6185bde27070af7464711b69" style="width: 100.0%; height: 100.0%;">T49 | Pine | Low</div>`)[0];
+                popup_f15ae771d92b1e21db40709928385d91.setContent(html_9a666b3f6185bde27070af7464711b69);
+            
+        
+
+        marker_82ac25723cb749b08abf33e460c1722b.bindPopup(popup_f15ae771d92b1e21db40709928385d91)
+        ;
+
+        
+    
+    
+                marker_82ac25723cb749b08abf33e460c1722b.setIcon(icon_0cb63102edf3021a85de9c73a7ae81ba);
+            
+    
+            marker_cluster_d3c077527204bd4b2b9f477c4bf60542.addTo(map_861c3baa0431a4597ca51360fe7025cd);
+        
+</script>
+</html>
