@@ -1,29 +1,3 @@
-import sqlite3
-import random
-
-DB = "database/treetrace.db"
-
-def create_db():
-    conn = sqlite3.connect(DB)
-    cur = conn.cursor()
-
-    cur.execute("""
-    CREATE TABLE IF NOT EXISTS trees (
-        tree_id TEXT,
-        species TEXT,
-        latitude REAL,
-        longitude REAL,
-        planting_year INTEGER,
-        health_status TEXT,
-        co2 REAL,
-        priority TEXT
-    )
-    """)
-
-    conn.commit()
-    conn.close()
-
-
 def insert_data():
     conn = sqlite3.connect(DB)
     cur = conn.cursor()
@@ -32,17 +6,53 @@ def insert_data():
     base_lon = 85.33
 
     for i in range(50):
+
         year = random.randint(1980, 2022)
         age = 2026 - year
 
-        health = random.choice(["Healthy", "Moderate", "Damaged"])
+        species = random.choice([
+            "Sal",
+            "Pine",
+            "Neem",
+            "Oak"
+        ])
 
-        co2 = age * 0.5
+        health = random.choice([
+            "Healthy",
+            "Moderate",
+            "Damaged"
+        ])
+
+        # CO₂ estimation based on species, age, and health
+
+        species_factor = {
+            "Neem": 20,
+            "Sal": 18,
+            "Oak": 25,
+            "Pine": 15
+        }
+
+        health_factor = {
+            "Healthy": 1.0,
+            "Moderate": 0.8,
+            "Damaged": 0.6
+        }
+
+        co2 = round(
+            species_factor[species]
+            * (1 + age / 50)
+            * health_factor[health],
+            2
+        )
+
+        # Priority assignment
 
         if age > 30 or health == "Damaged":
             priority = "High"
-        elif age > 15:
+
+        elif age > 15 or health == "Moderate":
             priority = "Medium"
+
         else:
             priority = "Low"
 
@@ -50,7 +60,7 @@ def insert_data():
         INSERT INTO trees VALUES (?, ?, ?, ?, ?, ?, ?, ?)
         """, (
             f"T{i}",
-            random.choice(["Sal", "Pine", "Neem", "Oak"]),
+            species,
             base_lat + random.uniform(-0.03, 0.03),
             base_lon + random.uniform(-0.03, 0.03),
             year,
@@ -61,9 +71,3 @@ def insert_data():
 
     conn.commit()
     conn.close()
-
-
-if __name__ == "__main__":
-    create_db()
-    insert_data()
-    print("Database ready")

@@ -2,3 +2,6 @@ pandas
 folium
 geopandas
 shapely
+streamlit
+streamlit-folium
+plotly
